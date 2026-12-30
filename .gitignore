@@ -18,3 +18,10 @@ src/app/var/
 /src/app/drivers/driver-manifest.json
 /src/app/drivers/load-compatible.sh
 /src/app/drivers/it87-corresponding-source.tar.gz
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.keystore
